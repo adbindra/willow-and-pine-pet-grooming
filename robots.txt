@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /teasoft-site.json
+
+Sitemap: https://adbindra.github.io/willow-and-pine-pet-grooming/sitemap.xml
